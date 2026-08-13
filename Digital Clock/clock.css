@@ -1,0 +1,25 @@
+body{
+  margin: 0;
+  background: url(assets/coming_soon.jpg);
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+#clock-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#clock{
+  font-size: 100px;
+  color: hsl(360,82.9%,46.7%);
+  font-family: monospace;
+  text-align: center;
+  font-weight: bold;
+  backdrop-filter: blur(5px);
+  width: 100%;
+}

@@ -1,0 +1,73 @@
+body{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background: #80808082;
+  font-family: sans-serif;
+}
+
+#myH1{
+  color: #ed6666;
+  font-size: 40px;
+  font-weight: bold;
+  text-align: center;
+}
+
+#watch-container{
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 30px;
+  border: 2px solid #292929;
+  padding: 80px;
+  background: #fff;
+  border-radius: 30px;
+  box-shadow: 5px 5px 8px hsl(0,0%,0.01%);
+}
+
+#display{
+  color: #4b4bd8;
+  font-family: monospace;
+  font-size: 35px;
+  font-weight: bold;
+}
+
+#controls{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+#startBtn, 
+#stopBtn,
+#resetBtn{
+  padding: 8px 18px;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+#startBtn{
+  background-color: hsla(120,100%,25.1%,0.714);
+}
+
+#startBtn:hover{
+  background-color: hsla(120,100%,15.1%,0.714);
+}
+
+#stopBtn{
+  background-color: hsla(0,100%,50%,0.737);
+}
+
+#stopBtn:hover{
+  background-color: hsla(0,100%,40%,0.737);
+}
+
+#resetBtn{
+  background-color: hsla(240,100%,50%,0.788);
+}
+
+#resetBtn:hover{
+  background-color: hsla(240,100%,40%,0.788);
+}
